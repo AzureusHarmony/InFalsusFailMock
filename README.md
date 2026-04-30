@@ -40,6 +40,7 @@ mingw32-make
 cd dist\release
 .\InFalsusFailMock-GUI.exe
 ```
+*PS：编译时，文件路径不要包含中文等非ASCII码字符*
 
 ## 使用说明
 
@@ -116,6 +117,7 @@ mingw32-make
 cd dist\release
 .\InFalsusFailMock-GUI.exe
 ```
+*PS：during compliation, do not include Chinese or other non-ASCII characters in the file path*
 
 ## Usage
 
