@@ -1,0 +1,41 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+
+# Qt generated files
+Makefile
+Makefile.*
+*.pro.user
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.autosave
+
+# Qt MOC
+moc_predefs.h
+
+# Build directories
+debug
+release
+build
+
+# MSYS2/MinGW
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution
+dist/
